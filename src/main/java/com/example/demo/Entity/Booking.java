@@ -51,5 +51,89 @@ public class Booking {
     public Booking() {
     }
 
-    // Getters and setters will be added next.
+   
+public Long getId() {
+    return id;
+}
+
+public Customer getCustomer() {
+    return customer;
+}
+
+public void setCustomer(Customer customer) {
+    this.customer = customer;
+}
+
+public EventType getEventType() {
+    return eventType;
+}
+
+public void setEventType(EventType eventType) {
+    this.eventType = eventType;
+}
+
+public EventPackage getEventPackage() {
+    return eventPackage;
+}
+
+public void setEventPackage(EventPackage eventPackage) {
+    this.eventPackage = eventPackage;
+}
+
+public LocalDate getEventDate() {
+    return eventDate;
+}
+
+public void setEventDate(LocalDate eventDate) {
+    this.eventDate = eventDate;
+}
+
+public LocalTime getStartTime() {
+    return startTime;
+}
+
+public void setStartTime(LocalTime startTime) {
+    this.startTime = startTime;
+}
+
+public LocalTime getEndTime() {
+    return endTime;
+}
+
+public void setEndTime(LocalTime endTime) {
+    this.endTime = endTime;
+}
+
+public String getLocation() {
+    return location;
+}
+
+public void setLocation(String location) {
+    this.location = location;
+}
+
+public Integer getGuestCount() {
+    return guestCount;
+}
+
+public void setGuestCount(Integer guestCount) {
+    this.guestCount = guestCount;
+}
+
+public String getSpecialRequirements() {
+    return specialRequirements;
+}
+
+public void setSpecialRequirements(String specialRequirements) {
+    this.specialRequirements = specialRequirements;
+}
+
+public BookingStatus getStatus() {
+    return status;
+}
+
+public void setStatus(BookingStatus status) {
+    this.status = status;
+}
+
 }
